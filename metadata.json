@@ -1,0 +1,6 @@
+{
+  "name": "آکادمی آموزش تکنسین داروخانه",
+  "description": "پلتفرم جامع آموزش تکنسین داروخانه، داروشناسی، نسخه‌خوانی و فروش بسته‌های آموزشی متصل به ربات تلگرام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
